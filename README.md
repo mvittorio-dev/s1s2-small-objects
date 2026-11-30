@@ -59,10 +59,11 @@ ships = extract_objects(det, {"vv": vv_linear, "vh": vh_linear}, pixel_m=10)
 
 ## References
 
-- Crisp, D. J. (2004). *The state-of-the-art in ship detection in synthetic aperture radar imagery*. DSTO-RR-0272.
-- Reed, I. S., & Yu, X. (1990). Adaptive multiple-band CFAR detection of an optical pattern with unknown spectral distribution. *IEEE TASSP*, 38(10).
-- Paolo, F. S. et al. (2024). Satellite mapping reveals extensive industrial activity at sea. *Nature*, 625.
-- Kuhn, H. W. (1955). The Hungarian method for the assignment problem. *Naval Research Logistics Quarterly*, 2.
+- Crisp, D. J. (2004). *The state-of-the-art in ship detection in synthetic aperture radar imagery* (DSTO-RR-0272). Defence Science and Technology Organisation, Australia.
+- Reed, I. S., & Yu, X. (1990). Adaptive multiple-band CFAR detection of an optical pattern with unknown spectral distribution. *IEEE Transactions on Acoustics, Speech, and Signal Processing*, 38(10), 1760–1770. https://doi.org/10.1109/29.60107
+- Paolo, F. S., et al. (2024). Satellite mapping reveals extensive industrial activity at sea. *Nature*, 625(7993), 85–91. https://doi.org/10.1038/s41586-023-06825-8
+- Kuhn, H. W. (1955). The Hungarian method for the assignment problem. *Naval Research Logistics Quarterly*, 2(1–2), 83–97. https://doi.org/10.1002/nav.3800020109
+- ESA. *Sentinel-1 Level-1 Ground Range Detected products* (technical guide): IW GRD-HR equivalent number of looks ≈ 4.4.
 
 ## Citation and license
 
