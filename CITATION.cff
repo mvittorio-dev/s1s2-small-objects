@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "s1s2-small-objects: Small-object detection and feature extraction from Sentinel-1 SAR and Sentinel-2 optical imagery: CFAR ship detection, object features and SAR-optical fusion"
+authors:
+  - family-names: Vittorio
+    given-names: Michele
+    affiliation: "Center for Analytics, University of New Haven"
+version: 0.1.0
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/micvittorio-unh/s1s2-small-objects"
+keywords: ["sentinel-1", "sentinel-2", "sar", "cfar", "object-detection", "ship-detection", "data-fusion", "remote-sensing"]
