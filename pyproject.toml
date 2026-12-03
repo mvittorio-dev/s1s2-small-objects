@@ -28,7 +28,7 @@ geo = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/micvittorio-unh/s1s2-small-objects"
+Homepage = "https://github.com/mvittorio-dev/s1s2-small-objects"
 
 [tool.setuptools.packages.find]
 where = ["src"]

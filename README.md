@@ -2,7 +2,7 @@
 
 **Small-object detection and feature extraction from free Copernicus imagery: CFAR ship detection on Sentinel-1 SAR, RX anomaly detection on Sentinel-2, per-object size, shape and polarimetric features, and cross-sensor fusion (SAR ↔ optical ↔ AIS) to find what is not reporting.**
 
-![CI](https://github.com/micvittorio-unh/s1s2-small-objects/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mvittorio-dev/s1s2-small-objects/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ![demo](docs/figures/small_objects.png)
@@ -70,4 +70,4 @@ ships = extract_objects(det, {"vv": vv_linear, "vh": vh_linear}, pixel_m=10)
 See [`CITATION.cff`](CITATION.cff). MIT-licensed.
 
 ---
-Developed by **Michele Vittorio**, Center for Analytics, University of New Haven.
+Developed by **Michele Vittorio**.
