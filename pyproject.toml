@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "s1s2-small-objects"
 version = "0.1.0"
-description = "Small-object detection and feature extraction from Sentinel-1 SAR and Sentinel-2 optical imagery: CFAR ship detection, object features and SAR-optical fusion"
+description = "Small-object detection on Sentinel-1 and Sentinel-2: CFAR ship detection, RX anomalies, object features and SAR-AIS matching to find dark vessels"
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = "Michele Vittorio"}]
