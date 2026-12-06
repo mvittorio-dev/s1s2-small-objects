@@ -57,6 +57,32 @@ ships = extract_objects(det, {"vv": vv_linear, "vh": vh_linear}, pixel_m=10)
 - Azimuth ambiguities ("ghost" ships) and wind turbines are the usual false alarms. Use elongation, VH/VV ratio and a persistence check across dates.
 - Size from 10 m GRD is biased by sidelobes and orientation. Calibrate it against AIS-reported lengths.
 
+## Maps and GIS files
+
+`python examples/gis_outputs.py` writes the results as standard GIS files and draws the map below. Copies are in [`docs/sample_outputs/`](docs/sample_outputs/) (synthetic Sentinel-1-like scene, 10 m pixels, placed offshore in UTM zone 31N).
+
+![map](docs/figures/detections_map.png)
+
+| File | Contents |
+|---|---|
+| [`sar_vv_db.tif`](docs/sample_outputs/sar_vv_db.tif) | VV backscatter in dB, with the land mask as band 2 |
+| [`detections.gpkg`](docs/sample_outputs/detections.gpkg) | layer detections: CFAR objects with length, width, elongation and whether an AIS position matched (dark = no match); layer ais: AIS positions |
+
+The GeoTIFFs are tiled and compressed, with overviews and named bands. GeoPackages can hold several layers. Both open directly in ArcGIS Pro (Add Data, or drag into the map), QGIS (Layer > Add Layer, or drag and drop) and GeoLibre, and in Python:
+
+```python
+import rasterio
+with rasterio.open("docs/sample_outputs/sar_vv_db.tif") as src:
+    print(src.crs, src.descriptions)
+    band1 = src.read(1)
+
+import geopandas as gpd
+print(gpd.list_layers("docs/sample_outputs/detections.gpkg"))
+gdf = gpd.read_file("docs/sample_outputs/detections.gpkg")
+```
+
+The writers are in `smallobj.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
+
 ## References
 
 - Crisp, D. J. (2004). *The state-of-the-art in ship detection in synthetic aperture radar imagery* (DSTO-RR-0272). Defence Science and Technology Organisation, Australia.
