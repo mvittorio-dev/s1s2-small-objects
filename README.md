@@ -83,6 +83,10 @@ gdf = gpd.read_file("docs/sample_outputs/detections.gpkg")
 
 The writers are in `smallobj.geoout` (`write_geotiff`, `write_vector`, `polygons_from_labels`), so you can produce the same outputs from your own data. They need `pip install ".[gis]"` (rasterio, geopandas, pyarrow).
 
+## Learning with this repo
+
+If you are studying SAR and optical detection, this repo doubles as a course module: CFAR from its statistics, RX anomaly detection, sensor fusion with missing data, and telling ships from clutter. The questions and exercises are in [LEARNING.md](LEARNING.md), with answer sketches you can open after trying them. Corrections and better answers are welcome.
+
 ## References
 
 - Crisp, D. J. (2004). *The state-of-the-art in ship detection in synthetic aperture radar imagery* (DSTO-RR-0272). Defence Science and Technology Organisation, Australia.
