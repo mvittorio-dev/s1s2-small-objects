@@ -2,6 +2,8 @@
 
 Detects and measures small objects in free Copernicus imagery: CFAR ship detection on Sentinel-1, RX anomaly detection on Sentinel-2, per-object features, and matching against AIS to find vessels that are not transmitting.
 
+For a complete case study, small boats in the Venice lagoon from Sentinel-2 and Sentinel-1 with the code for our *Remote Sensing* (2026) paper, see [venice-lagoon-boats](https://github.com/mvittorio-dev/venice-lagoon-boats).
+
 ![CI](https://github.com/mvittorio-dev/s1s2-small-objects/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
